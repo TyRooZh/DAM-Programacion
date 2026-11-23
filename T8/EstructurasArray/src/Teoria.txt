@@ -1,3 +1,5 @@
+Son un vector
+Array (compleja) -> variable done se guardan conjunto de valores
 Variable
     naturaleza
         primitivo -> dato || int boolean
@@ -34,4 +36,98 @@ Estructura de almacenamiento -> armario -> baldas
 
             -ordenar, combinarlos
 
+        Funcionalidades -> no tiene funcionalidades "grandes"
+                           Arrays.funcionalidad();
+
     Dinamicas
+
+        Collections
+            List< -> ArrayList<v>
+            Map<> -> HashMap<k,v>
+
+            ArrayList
+                Caracteristicas
+
+                tamaño: cambiante (dinamico) -> ArrayList lista = new ArrayList() ["Borja", "Marta", "Luis", "Juan"]
+                                                ArrayList lista = new ArrayList() [6] --> no vamos a trabajar con este
+
+                asocian los elementos -> indexados, asocian a posiciones en Base 0
+                                         ["G","A","B","C","D","E","F"]
+                                           0.  1.  2.  3.  4.  5.  6.
+                                         for(i=0; i<letras.size(); i++)
+                                         for(i=letras.size()-1; i>=0; i--)
+                                         foreach (String item : letras) {}
+
+                tamaño de la coleccion -> lista.size() -> el tamaño actual de la lista
+
+                funcionalidades:
+                                         nombres = new ArrayList()
+
+                                         - Añadir un elemento  .add(Elemento) nombres.add("Borja") nombre.add("Marta")
+
+                                         ["Borja","MArta"]
+                                         addfirst("Luis")
+                                         ["Luis","Borja","MArta"]
+
+                                         addLast("Marcos")
+                                         ["Luis","Borja","MArta","Marcos"]
+
+
+                                         - Borrar un elemento: lista.delete(posicion)  lista.delete(elemento)
+
+                                         ["Luis","Borja","MArta","Marcos"]
+                                         nombres.delete(3)
+                                         ["Luis","Borja","MArta"]
+                                         nombres.delete("Borja"
+                                         ["Luis","MArta"]
+
+                                         [12,23,1,2,3,4,15]
+                                         notas.delete(1) -> la posicion notas .delete(new Integer(1)) -> para borrar el dato
+
+
+
+                                         - Obtener un elemento: lista.get(posicion) getLast getFirst
+                                          ["Luis","MArta"]
+                                          lista.get(0) -> Luis
+                                          lista.get(10) -> IndexOutofBoundException
+
+                                         - Cambiar un elemento: set (oldValue, newValue)
+
+                                          ["Luis","MArta"]
+                                          lista.set("Luis", "Julia") || lista.set(0, "Julia)"
+                                           ["Julia","MArta"]
+
+
+                                         - Obtener el tamaño: lista.size()
+
+                                         - Esta vacia la lista?: lista.isEmpty() -> boolean
+                                         - Vaciar la lista: lista.clear()
+
+                                          ["Luis","MArta"]
+                                          lista.clear()
+                                          []
+
+                Tipado: ArrayList<Integer> lista = new ArrayList()
+                        ArrayList<Double> lista = new ArrayList()
+                        ArrayList<Boolean> lista = new ArrayList()
+                        ArrayList<Alumno> lista = new ArrayList()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
