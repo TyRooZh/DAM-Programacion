@@ -1,0 +1,50 @@
+================================================================================
+EJERCICIO: EL CUADRADO MAGICO (ARRAYS BIDIMENSIONALES / MATRICES)
+================================================================================
+
+OBJETIVO:
+Desarrollar un programa en Java que genere y rellene automaticamente una matriz
+cuadrada (N x N) con numeros aleatorios sin repetir, hasta lograr formar un
+Cuadrado Magico valido.
+
+--------------------------------------------------------------------------------
+REQUISITOS FUNCIONALES:
+--------------------------------------------------------------------------------
+1. Dimension de la matriz:
+   - Pedir al usuario por consola el tamano N de la matriz cuadrada (por ejemplo,
+     3x3 o 4x4).
+
+2. Relleno sin repeticiones:
+   - Rellenar todas las posiciones de la matriz con numeros enteros aleatorios
+     comprendidos entre 1 y N^2 (por ejemplo, del 1 al 9 en una matriz 3x3).
+   - Es obligatorio asegurar que ningun numero se repita dentro de la matriz.
+
+3. Condicion de Cuadrado Magico:
+   - El programa debe comprobar si la matriz generada cumple la propiedad
+     matematica del cuadrado magico:
+     * La suma de cada una de sus filas,
+     * La suma de cada una de sus columnas,
+     * Y la suma de sus dos diagonales principales
+     deben dar exactamente el mismo resultado (la constante magica).
+
+4. Bucle de intentos y salida por consola:
+   - Si la matriz generada no es magica, el programa debe volver a generar una
+     nueva matriz aleatoria y repetir el proceso automaticamente hasta dar con
+     una valida.
+   - Una vez encontrada, debe imprimir por consola:
+     * La matriz completa formateada en forma de cuadricula.
+     * El valor de la suma magica.
+     * El numero total de intentos que ha necesitado hasta encontrarla.
+
+--------------------------------------------------------------------------------
+PISTAS DE ESTRUCTURA:
+--------------------------------------------------------------------------------
+- Divide el problema en metodos auxiliares pequenos:
+  * Uno para comprobar si un numero ya existe en la matriz.
+  * Uno para sumar una fila concreta.
+  * Uno para sumar una columna concreta.
+  * Uno para sumar las diagonales.
+  * Uno para mostrar la matriz por pantalla.
+- Recuerda recorrer el array bidimensional (int[][] matriz = new int[n][n])
+  utilizando dos bucles for anidados (i para filas, j para columnas).
+================================================================================
