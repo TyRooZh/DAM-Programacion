@@ -1,0 +1,31 @@
+MVC (Model View Controller)
+
+liga Fantasy -> los partidos, repartir puntos, jugadores, equipos
+
+    Liga
+
+    nombre: String
+    Equipos: ArrayList<Equipo>
+    Ganador: Equipo -> ordenar la lista por puntos
+    ¿¿??
+
+
+    Equipo
+
+        nombre: String
+        presupuesto: int
+        plantilla: unos cuantos jugadores - ArrayList<Jugador>
+        calidad: int -> media de los jugadores
+        puntos: int
+
+
+    Jugador
+
+        id(PK): int -> inequivoca al jugador
+        nombre: String
+        calidad: int
+        estrella: bool
+        precio: int
+        edad: int
+        posicion: String ****
+
