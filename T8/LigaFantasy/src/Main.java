@@ -1,9 +1,15 @@
 import model.Equipo;
 import model.Jugador;
+import model.Partido;
 import util.Posicion;
+
+import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
+
+        int id = 0;
+        ArrayList<String> lista = new ArrayList<>();
 
         final String [] posiciones = new String[] {"POR", "DEF", "MED", "DEL"};
 
@@ -14,6 +20,19 @@ public class Main {
 
         Equipo madrid = new Equipo("Real Madrid", 1000000000);
         //arbeloa.mostrarDatos();
+        Partido partido = new Partido();
+
+        madrid.getPlantilla().add(vinicius);
+        madrid.getPlantilla().add(lamine);
+        madrid.ficharJugador(vinicius);
+        madrid.ficharJugador(pedri);
+        madrid.ficharJugador(lamine);
+        madrid.mostrarJugadores();
+        madrid.venderJugador(3);
+
+        System.out.println("Lista = "+lista);
+
+
 
     }
 }

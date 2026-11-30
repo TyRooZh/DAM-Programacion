@@ -1,8 +1,11 @@
 package model;
 
 import java.util.ArrayList;
+import java.util.function.Predicate;
 
 public class Equipo {
+
+    private int id;
     private String nombre;
     private int presupuesto;
     private ArrayList<Jugador> plantilla;
@@ -38,9 +41,80 @@ public class Equipo {
     }
 
     // TODO -> completar los metodos del equipo
+
     // fichar
+
+    public void ficharJugador(Jugador jugador) {
+        if(presupuesto>jugador.getPrecio() && plantilla.size()<3) {
+            this.presupuesto -= jugador.getPrecio();
+            this.plantilla.add(jugador);
+            System.out.println("Fichado!");
+        } else {
+            System.out.println("No tienes dinero");
+        }
+    }
     // vender
-    // mostrarJugadores
+
+    public void venderJugador(int id) {
+
+        /*for (Jugador item: plantilla) {
+            if (item.getId() == id) {
+                presupuesto += item.getPrecio();
+                plantilla.remove(item);
+                System.out.println("Jugador vendido por "+item.getPrecio());
+                return; // termina el metodo --> break, rompe la iteracion del bloque mas cercano, entonces se veria el sout de abajo.
+            }
+        }
+        System.out.println("El jugador no esta en la plantilla");
+
+         */
+
+        boolean borrado =plantilla.removeIf(new Predicate<Jugador>() {
+            @Override
+            public boolean test(Jugador jugador) {
+                return jugador.getId() == id;
+            }
+        });
+
+        System.out.println( borrado ? "Borrado correctamente" : "No se encuentra");
+        /*
+        if(borrado) {
+            System.out.println("Borrado correctamente");
+        } else {
+            System.out.println("No esta en la plantilla");
+        }
+
+         */
+
+
+
+    }
+    // mostrarJugadoresEstrella
+
+    public void mostrarJugadoresEstrella() {
+        for (Jugador item: plantilla) {
+            if (item.isEstrella()) {
+                item.mostrarDatos();
+            }
+        }
+    }
+
+    public Jugador buscarJugador(int id) {
+        for (Jugador item: plantilla) {
+            if(item.getId() == id)
+                return item;
+        }
+
+        return null;
+
+    }
+
+    public void mostrarJugadores() {
+        for (Jugador item : plantilla) {
+            System.out.println("Mostrando datos de "+getNombre());
+            item.mostrarDatos();
+        }
+    }
     // mostrarEstrellas
 
     // TODO -> completar el modelo de la liga

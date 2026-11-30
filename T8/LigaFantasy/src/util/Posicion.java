@@ -5,10 +5,23 @@ public enum Posicion {
     // conjunto de objetos con tamaño fijo donde se pueden cambiar los valores
     // conjunto de objetos con tamaño fijo donde No se pueden cambiar los valres, con valores predefinidos
 
-    POR ("Portero", "Alta"), DEL ("Delantero", "ALta"), MED ("Mediocentro", ), DEF;
+    POR("Portero", "Alta"), DEL("Delantero", "Alta"),
+    MED("Mediocentro", "Media"), DEF("Defensa", "Media");
 
     private String nombre;
     private String incidencia;
 
-    private Posicion
+    private Posicion (String nombre, String incidencia) {
+        this.nombre = nombre;
+        this.incidencia = incidencia;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public String getIncidencia() {
+        return incidencia;
+    }
+
 }

@@ -12,7 +12,7 @@ public class Jugador {
 
     public Jugador() {}
 
-    public  Jugador(int id, String nombre, int calidad, int precio, String posicion ) {
+    public  Jugador(int id, String nombre, int calidad, int precio, Posicion posicion ) {
         this.id = id;
         this.nombre = nombre;
         this.calidad = calidad;
@@ -21,7 +21,7 @@ public class Jugador {
         this.estrella = this.calidad > 90;
     }
 
-    public Jugador( int id, String nombre, int precio, String posicion) {
+    public Jugador( int id, String nombre, int precio, Posicion posicion) {
         this.nombre = nombre;
         this.id = id;
         this.precio = precio;
@@ -78,7 +78,7 @@ public class Jugador {
         this.precio = precio;
     }
 
-    public String getPosicion() {
+    public Posicion getPosicion() {
         return posicion;
     }
 
