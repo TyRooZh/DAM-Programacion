@@ -38,24 +38,27 @@ public class Equipo {
     public void mostrarDatos() {
         System.out.println("nombre = " + nombre);
         System.out.println("presupuesto = " + presupuesto);
+        System.out.println("puntos = " + puntos);
     }
 
     // TODO -> completar los metodos del equipo
 
     // fichar
 
-    public void ficharJugador(Jugador jugador) {
+    public boolean ficharJugador(Jugador jugador) {
         if(presupuesto>jugador.getPrecio() && plantilla.size()<3) {
             this.presupuesto -= jugador.getPrecio();
             this.plantilla.add(jugador);
             System.out.println("Fichado!");
+            return true;
         } else {
             System.out.println("No tienes dinero");
+            return false;
         }
     }
     // vender
 
-    public void venderJugador(int id) {
+    public Jugador venderJugador(int id) {
 
         /*for (Jugador item: plantilla) {
             if (item.getId() == id) {
@@ -69,6 +72,8 @@ public class Equipo {
 
          */
 
+        Jugador jugador = buscarJugador(id);
+
         boolean borrado =plantilla.removeIf(new Predicate<Jugador>() {
             @Override
             public boolean test(Jugador jugador) {
@@ -77,6 +82,7 @@ public class Equipo {
         });
 
         System.out.println( borrado ? "Borrado correctamente" : "No se encuentra");
+        return jugador;
         /*
         if(borrado) {
             System.out.println("Borrado correctamente");
